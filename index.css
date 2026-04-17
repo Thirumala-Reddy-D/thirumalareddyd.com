@@ -1,0 +1,211 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing:border-box;
+}
+body{
+    background-color:#F2EDC2;
+    font-family:'Inter',sans-serif;
+}
+h1{
+    font-family:'Montserrat',sans-serif;
+}
+
+/* Nav bar style */
+
+nav{
+    height:95vh;
+    margin:2px;
+    width:3.7rem;
+    background-color:#346739;
+    position:fixed;
+    border-radius:1rem;
+    margin-top:1%;
+}
+ul{
+    list-style-type: none;
+    padding:1rem;
+    padding-top:4.9rem;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    gap:55px;
+}
+a{
+    text-decoration: none;
+    color:#ffffff;
+    justify-content: space-around;
+}
+@keyframes rotate {
+    0%{
+        transform: rotate(0deg) scale(1.5);
+    }
+    50%{
+        transform: rotate(30deg) scale(1.5);
+    }
+    100%{
+        transform: rotate(-30deg) scale(1.5);
+    }
+}
+.fa-solid{
+    font-size:1.8rem;
+}
+.fa-solid:hover{
+    animation:rotate 0.8s linear infinite both;
+}
+
+/* Main style */
+
+main{
+    margin-left: 4rem;
+    height:100vh;
+    width: calc(100% - 4rem);
+    display:flex;
+    gap:20px;
+}
+.imagecontainer{
+    height:97vh;
+    width:45%;
+    padding-top:30px;
+}
+img{
+    height:100%;
+    width:100%;
+}
+.biocard{
+    height:min-content;
+    border:0.1rem solid green;
+    border-radius:1rem;
+    position:absolute;
+    left:650px;
+    background-color: #9FCB98;
+    top:220px;
+    padding:2rem;
+    transition: transform linear 0.8s;
+}
+.biocard:hover{
+    transform: scale(1.1);
+}
+
+/* Biography */
+
+.biography{
+    margin-left: 5.3rem;
+    margin-top:10%;
+}
+#biohead,#education,#skills{
+    border-bottom:1.8px solid green;
+    display:inline;
+}
+.bio{
+    border:1.5px solid green;
+    width:83%;
+    height:84vh;
+    border-radius:10px;
+    margin:5% auto;
+    font-size:1.3rem;
+    padding:50px;
+    background-color: #9FCB98;
+    transition: transform 1s linear;
+}
+.bio:hover{
+    transform:rotateZ(3deg);
+}
+.biocontent{
+    text-align: justify;
+}
+
+/* Education Details */
+
+#education-details{
+    width:88%;
+    height:84vh;
+    border-radius:10px;
+    margin:10% auto;
+    margin-left:5.3rem;
+    font-size:1.3rem;
+    padding:20px;
+}
+.colleges{
+    display:flex;
+    flex-wrap: wrap;
+    width:100%;
+    padding:2%;
+    height:max-content;
+}
+.courseheading{
+    display:inline;
+}
+.course{
+    border:1px solid green;
+    border-radius:5px;
+    margin:1%;
+    width:31%;
+    margin-top:5%;
+    background-color: #9fcb98;
+    font-size:1.1rem;
+    padding:2%;
+    display:inline;
+}
+.course:hover{
+    box-shadow: 10px 6px 5px rgb(0, 128, 0, 0.5);
+    border:2px solid green;
+}
+.verify-document {
+    position: relative;              /* important */
+    display: inline-block;
+    padding: 15px 25px;
+    background-color: green;
+    color: white;
+    border: none;
+    margin: 5px;
+    border-radius: 8px;
+    text-decoration: none;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+/* arrow (hidden initially) */
+.verify-document::after {
+    content: "\00BB";
+    position: absolute;
+    right: -20px;        /* start outside */
+    top: 50%;
+    transform: translateY(-50%);
+    opacity: 0;
+    transition: 0.3s;
+}
+
+/* hover effect */
+.verify-document:hover {
+    padding-right: 40px;   /* space for arrow */
+}
+
+/* animate arrow */
+.verify-document:hover::after {
+    right: 15px;           /* slide in */
+    opacity: 1;
+}
+
+/* skills */
+.my-skills{
+    margin-left:5.3rem;
+    width:calc(97% - 5.3rem);
+    padding:20px;
+    height: fit-content;
+}
+.skills{
+    display: flex;
+    padding:2%;
+    flex-wrap: wrap;
+}
+.skill{
+    padding:2%;
+    margin:1%;
+    padding-bottom:0.5%;
+    border:1px solid green;
+    border-radius:8px;
+    background-color:#9fcb98;
+}
+
+/* Projects */
